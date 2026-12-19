@@ -4,12 +4,14 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261218-2000/yunzhonghe66/boost-makefun-x-20261218/rank.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261218-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261218-2000/yunzhonghe66/boost-makefun-x-20261218/reward.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261218-2000)
 
-Four quote posts from the public X account @altasoln, each quoting a
-different recent @makefunai post for this make.fun bounty. Every quote
-is worded differently, tags @makefunai, carries the entrant play code,
-and the quoted @makefunai post is liked from the same account before
-submitting. `POSTS.json` holds the four quote-post links; `main.ts`
-checks the list and copies it to the output directory for the grader.
+Entry for make.fun's daily X boost bounty. From the public account
+@altasoln, four quote posts each amplify a different recent
+@makefunai post, every one written in its own words, tagging
+@makefunai and carrying the entrant's play code; each quoted post
+was also liked from that same account. The four quote links live in
+`POSTS.json`, and `main.ts` validates that list — count, URL shape,
+no duplicates, single account — before copying it to the output
+directory where the grader reads it.
 
 ## Run it
 
